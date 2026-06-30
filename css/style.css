@@ -181,3 +181,21 @@ footer{
     display:inline-block;
     margin-top:10px;
 }
+
+/* ==========================
+   Top Bar
+========================== */
+
+.top-bar{
+    background:#ff6b6b;
+    color:white;
+    font-size:14px;
+    padding:10px 0;
+}
+
+.top-bar .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
